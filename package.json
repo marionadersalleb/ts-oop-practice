@@ -1,0 +1,20 @@
+{
+  "name": "ts-oop-practice",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Route Mobile Development Diploma - React Native - TypeScript OOP practice projects",
+  "type": "commonjs",
+  "scripts": {
+    "task1": "tsx src/task1-library/index.ts",
+    "task2": "tsx src/task2-bank/index.ts",
+    "task3": "tsx src/task3-payroll/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "tsx": "^4.23.16",
+    "typescript": "^5.9.3",
+    "vitest": "^5.1.2"
+  }
+}
